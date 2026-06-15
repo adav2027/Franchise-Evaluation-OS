@@ -1,0 +1,25 @@
+# Secrets & local paths
+.env
+config/franchise-inbox.json
+config/franchise-fdds.json
+config/sba-franchise-directory.json
+config/operator-profile.md
+config/search-mandate.md
+**/secrets*.json
+
+# FDDs and large extracts (keep locally, not in git)
+inbox/franchises/**/*.pdf
+outputs/franchises/**/fdd-extract.txt
+Knowledge/Reference/sba-franchise-directory/*.xlsx
+Knowledge/Reference/sba-franchise-directory/*.csv
+
+# OS noise
+.DS_Store
+logs/
+*.pyc
+__pycache__/
+.venv/
+
+# Optional local symlink target
+inbox/franchises/*
+!inbox/franchises/.gitkeep

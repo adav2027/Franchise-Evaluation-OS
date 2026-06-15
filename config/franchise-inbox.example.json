@@ -1,0 +1,4 @@
+{
+  "franchise_inbox_path": "inbox/franchises",
+  "notes": "Copy to franchise-inbox.json and set franchise_inbox_path to your Drive folder if needed."
+}

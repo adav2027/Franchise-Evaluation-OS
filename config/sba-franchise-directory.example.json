@@ -1,0 +1,11 @@
+{
+  "effective_date": "YYYY-MM-DD",
+  "source_download": "Franchise Directory YYYY-MM-DD.xlsx",
+  "workspace_file": "Knowledge/Reference/sba-franchise-directory/franchise-directory-YYYY-MM-DD.xlsx",
+  "csv_cache": "Knowledge/Reference/sba-franchise-directory/franchise-directory-YYYY-MM-DD.csv",
+  "eligibility_output": "outputs/franchise-sba-eligibility.csv",
+  "notes": "Download from https://www.sba.gov/document/support-franchise-directory",
+  "brand_aliases": {
+    "example-brand": ["Example Brand Inc", "Example Brand Franchise"]
+  }
+}

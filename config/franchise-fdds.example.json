@@ -1,0 +1,14 @@
+{
+  "imported_at": null,
+  "workspace_path": "inbox/franchises",
+  "brands": [
+    {
+      "slug": "example-brand",
+      "name": "Example Brand",
+      "sector": "{{YOUR_SECTOR_LABEL}}",
+      "workspace_fdd": "inbox/franchises/example-brand/fdd.pdf",
+      "reviewed": false,
+      "analysis": null
+    }
+  ]
+}
